@@ -55,7 +55,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup Rust build environment
-        uses: firestoned/github-actions/rust/setup-rust-build@f52366c4f57f0110012035ac1bcd0bee4075b3e9 # v1.4.0
+        uses: firestoned/github-actions/rust/setup-rust-build@a85380cadeed1b645728d93e539ad15f4e1f7b47 # v1.4.1
         with:
           target: x86_64-unknown-linux-gnu
 
