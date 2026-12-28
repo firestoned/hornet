@@ -55,7 +55,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup Rust build environment
-        uses: firestoned/github-actions/rust/setup-rust-build@f52366c4f57f0110012035ac1bcd0bee4075b3e9 # v1.4.0
+        uses: firestoned/github-actions/rust/setup-rust-build@a85380cadeed1b645728d93e539ad15f4e1f7b47 # v1.4.1
         with:
           target: x86_64-unknown-linux-gnu
 
@@ -161,7 +161,7 @@ jobs:
         run: make coverage-summary COVERAGE_JSON=target/coverage/e2e/coverage.json COVERAGE_TITLE="E2E coverage (hornet CLI against BIND9, not gated)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload e2e coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: target/coverage/e2e/lcov.info
           flags: e2e
